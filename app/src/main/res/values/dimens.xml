@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="radius_small">4dp</dimen>
+    <dimen name="radius_chip">8dp</dimen>
+    <dimen name="radius_card">14dp</dimen>
+    <dimen name="border_stroke">1dp</dimen>
+    <dimen name="chart_height">200dp</dimen>
+    <dimen name="chart_stroke_width">2.5dp</dimen>
+    <dimen name="chart_dot_radius">4dp</dimen>
+    <dimen name="depth_row_height">24dp</dimen>
+    <dimen name="icon_xs">14dp</dimen>
+    <dimen name="icon_lg">40dp</dimen>
+</resources>
