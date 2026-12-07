@@ -1,7 +1,0 @@
-# PulseTrade Project Guidelines
-
-- Keep `domain/` packages pure Kotlin with zero `android.*`, `retrofit2.*`, or `androidx.room.*` imports.
-- Put reusable Compose components, theme tokens, formatters, Flow extensions, and constants under `core/utils/`.
-- Back all UI strings, colors, and dimens with `res/values/` XML resources; avoid inline hex colors or magic dp literals.
-- Keep `cleartextTrafficPermitted="false"`, `allowBackup="false"`, `FLAG_SECURE`, and Keystore AES-GCM cash encryption enabled.
-- Maintain `O(1)` symbol map updates and bounded `RingBuffer` chart buffers; collect streams off the main thread.

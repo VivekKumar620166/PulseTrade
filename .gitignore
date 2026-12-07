@@ -14,3 +14,4 @@
 .env.*
 google-services.json
 local.defaults.properties
+.cursorrules
